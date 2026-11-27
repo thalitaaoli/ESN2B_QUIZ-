@@ -4,16 +4,8 @@ public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-      // --- CABEÇALHO DO PROGRAMA ---
-System.out.println("==================================================");
-System.out.println("            SISTEMA DE QUIZ - ACADEMIA & NUTRIÇÃO ");
-System.out.println("==================================================");
-System.out.println(" Faculdade: Unifan                                ");
-System.out.println(" Aluno: Thalita Oliveira Nunes                    ");
-System.out.println(" Professor: Brenno Pimenta da Costa               ");
-System.out.println(" Tema: Musculação, Treino e Nutrição Esportiva    ");
-System.out.println("==================================================\n");
-
+      // --- CHAMANDO CABEÇALHO DO PROGRAMA ---
+         Cabecalho.exibir();
         // Criação do vetor de 15 questões
         Questao[] questoes = new Questao[15];
 
